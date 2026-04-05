@@ -1,0 +1,8 @@
+data.json
+uploads/
+__pycache__/
+*.pyc
+server.log
+nohup.out
+venv/
+.env
